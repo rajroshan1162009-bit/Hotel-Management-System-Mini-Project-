@@ -91,7 +91,6 @@ while True:
                     json.dump(rooms,file,indent=4)
                 
                 print(f"\n✅ Room {room_num} booked successfully!\n")
-                print(f"Customer Name: {customer_name} | Days: {stay_days} | Total Cost: Rs {room_cost}")
         except ValueError:
             print('Invalid Input!\nPlease Enter a Valid Input\n.')
     # 3. Check-out + Generating Bill's
@@ -201,4 +200,5 @@ while True:
         print('Exiting From this Program...')
         break
     else:
+
         print('Try Again...')
