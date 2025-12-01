@@ -1,0 +1,47 @@
+{
+    "100": {
+        "type": "Standard",
+        "price": 1500,
+        "status": "Available"
+    },
+    "101": {
+        "type": "Standard",
+        "price": 1500,
+        "status": "Available"
+    },
+    "102": {
+        "type": "Standard",
+        "price": 1500,
+        "status": "Available"
+    },
+    "103": {
+        "type": "Delux",
+        "price": 5000,
+        "status": "Available"
+    },
+    "104": {
+        "type": "Delux",
+        "price": 5000,
+        "status": "Available"
+    },
+    "105": {
+        "type": "Delux",
+        "price": 5000,
+        "status": "Available"
+    },
+    "106": {
+        "type": "Suite",
+        "price": 7000,
+        "status": "Available"
+    },
+    "107": {
+        "type": "Suite",
+        "price": 7000,
+        "status": "Available"
+    },
+    "108": {
+        "type": "Suite",
+        "price": 7000,
+        "status": "Available"
+    }
+}
